@@ -1,0 +1,145 @@
+/*^ gloable  */
+
+:root {
+  --main-color: #F54900;
+}
+
+body {
+  background-color: #fffceb;
+}
+
+.bg-orange {
+  background-color: var(--main-color);
+}
+.bg-orange-light {
+  background-color: #ffedd4;
+}
+.text-orange {
+  color: var(--main-color);
+}
+
+.bg-green {
+  background-color: #dbfce7;
+}
+.bg-blue {
+  background-color: #dbeafe;
+}
+
+.bg-gray {
+  background-color: #f9fafb;
+}
+
+.text-green {
+  color: #22c55e;
+}
+.text-blue {
+  color: #3b82f6;
+}
+
+.text-red-dark {
+  color: #A61A23;
+}
+
+ul li {
+  cursor: pointer;
+}
+
+/*^ start navbar */
+
+
+.navbar ul li i {
+  color: #4a5565;
+}
+
+.navbar ul li:hover {
+  color: var(--main-color);
+}
+.navbar ul li:hover i {
+  color: var(--main-color);
+}
+
+
+.navbar ul li img {
+  border: 2px solid #fdc27f;
+}
+
+
+
+
+/*^ start hero section */
+
+.hero-section .nav-link {
+  color: #6a7282;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link,
+.nav-pills .show > .nav-link {
+  color: var(--main-color);
+  background-color: transparent;
+  border-bottom: 2px solid var(--main-color);
+  transform: scale(0deg);
+}
+
+.hero-section .padge-img-buttom {
+  width: 90%;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.hero-section .padge-img-top {
+  top: 20px;
+  left: 20px;
+}
+
+.hero-section .warning-extended-time {
+  background-color: #fef2f2;
+  border-left: 4px solid red;
+}
+
+.ingredients-content,
+.instructions-content,
+.chefs-tips-content {
+  max-height: 300px;
+}
+
+.chefs-tips-content > div {
+  background-color: #fffbeb;
+  border-left: 5px solid #ffb900;
+}
+
+.btn-orange {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #ef3200;
+  --bs-btn-hover-border-color: var(--main-color);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #ef3200;
+  --bs-btn-active-border-color: #ef3200;
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--main-color);
+  --bs-btn-disabled-border-color: var(--main-color);
+}
+
+
+.hero-section .button-primary button {
+  transition: transform 0.3s;
+}
+
+.hero-section .button-primary button:hover {
+  transform: scale(1.05);
+}
+
+.hero-section .icon i {
+  background-color: #ffedd4;
+}
+
+.hero-section .icon i:hover {
+  background-color: #ffd6a7;
+}
+
+
